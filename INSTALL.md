@@ -18,7 +18,7 @@ Pick your device:
 
 ## Android
 
-1. **Open the download link on your phone.** Tap this: [ByabshaOS.apk](https://github.com/wr41thsec/stockflow-releases/releases/latest/download/ByabshaOS.apk). It is a big file, so use Wi-Fi if you can.
+1. **Open the download link on your phone.** Tap this: [ByabshaOS.apk](https://github.com/wr41thsec/byabshaos-releases/releases/latest/download/ByabshaOS.apk). It is a big file, so use Wi-Fi if you can.
 2. **Wait for the download to finish.** You will see a message at the top of the screen. If the phone asks "Download this type of file?", tap **Download** or **OK**.
 3. **Tap the file.** Pull down the top of the screen and tap **ByabshaOS.apk**. Or open **Files** (or **My Files**), then **Downloads**, and tap **ByabshaOS.apk**.
 4. **The phone may say "For your security, your phone is not allowed to install unknown apps from this source".**
@@ -38,7 +38,7 @@ Later, you will find the **ByabshaOS** icon on your phone like any other app.
 
 You need Windows 10 or Windows 11.
 
-1. **Open the download link** in your browser (Chrome, Edge, anything): [ByabshaOS-Setup.exe](https://github.com/wr41thsec/stockflow-releases/releases/latest/download/ByabshaOS-Setup.exe).
+1. **Open the download link** in your browser (Chrome, Edge, anything): [ByabshaOS-Setup.exe](https://github.com/wr41thsec/byabshaos-releases/releases/latest/download/ByabshaOS-Setup.exe).
 2. **Wait for the download to finish.** Click the file name at the bottom or top of the browser, or open the **Downloads** folder.
 3. **Double-click ByabshaOS-Setup.exe.**
 4. **If a blue window says "Windows protected your PC":**
@@ -95,6 +95,6 @@ Install the app there, tap **Sign in** (not Sign up), and type the same email an
 
 - **"You need an internet connection the first time you sign in":** connect to Wi-Fi or mobile data and try again.
 - **Wrong password:** use **Forgot password?**.
-- **The app says "Waiting for approval" for a long time:** open **Help & support** and write to us, or ask the person who gave you the app.
+- **The app says "Waiting for approval" for a long time:** ask the person who gave you the app, then tap **Check again**.
 - **Cannot install on Android:** make sure there is some free space on your phone (at least 300 MB) and repeat step 4 above.
 - **Anything else:** open **Help & support** inside the app and send us a message. We reply there.
